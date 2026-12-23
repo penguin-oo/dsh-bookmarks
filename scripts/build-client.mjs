@@ -26,7 +26,7 @@ const result = await build({
   bundle: true,
   format: "cjs",
   platform: "browser",
-  external: ["react", "react-dom", "react/jsx-runtime", "@deepseek-ai/dsh-client-ui-primitives"],
+  external: ["react", "react-dom", "react/jsx-runtime", "zod", "@deepseek-ai/dsh-client-ui-primitives"],
   jsx: "automatic",
   target: "es2020",
   write: false,
